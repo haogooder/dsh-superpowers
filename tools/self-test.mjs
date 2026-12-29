@@ -89,7 +89,7 @@ check('manifest declares the bundle and its patch file', () => {
   assert.equal(manifest.exports['./icon'], './icon.svg', 'the Plugin Manager reads ./icon')
   assert.equal(manifest.exports['./locale/*.json'], './locale/*.json', 'the Plugin Manager reads ./locale/*.json')
   assert.equal(manifest.dsh?.manifestVersion, 1)
-  assert.match(manifest.engines?.dsh ?? '', /^\^0\.3\.0-rc\.2$/, 'engines.dsh must name the verified runtime')
+  assert.match(manifest.engines?.dsh ?? '', /^>=0\.3\.0$/, 'engines.dsh must accept 0.3.0 and later')
 })
 
 check('files[] covers the patch, locales, icon, docs, skills, ledger, and runtime entry', () => {

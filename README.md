@@ -94,7 +94,7 @@ npm publish                      # publishes the version in package.json
 
 The package name is scoped, and scoped packages publish as private by default; `publishConfig.access: public` in `package.json` is what makes plain `npm publish` go out as public without an extra `--access public`.
 
-Bump `version` for every release, including a re-sync to a new upstream tag (the sync script prints a reminder). The market reads `name`, `version`, `dsh.bundle`, `icon.svg`, and `locale/*.json` from the published tarball, so `npm pack` first and check the file list it prints. `engines.dsh` (`^0.3.0-rc.2`) is what tells DSH which releases may load it.
+Bump `version` for every release, including a re-sync to a new upstream tag (the sync script prints a reminder). The market reads `name`, `version`, `dsh.bundle`, `icon.svg`, and `locale/*.json` from the published tarball, so `npm pack` first and check the file list it prints. `engines.dsh` (`>=0.3.0`) is what tells DSH which releases may load it.
 
 ## Configuration
 
@@ -115,7 +115,7 @@ The setting is validated by the plugin's `Config` schema, so a wrong type fails 
 - Where a user has their own copy of a skill (for example `~/.agents/skills/using-superpowers.md`), DSH's registry prefers the nearer user layer; this bundle only supplies the names nothing else provides.
 - Skill contents are upstream's, including its instructions to invoke skills before acting. Where upstream adapts per harness, DSH is absent: `using-superpowers` lists platform references for Claude Code, Codex, Pi, Antigravity, Hermes, and Muse but none for DSH, and the subagent-dispatching skills assume a dispatch-a-subagent tool under names DSH does not use — map them onto the tools your session has. Review the skills as you would any instructions you give an agent.
 - Verified on DeepSeek Harness 0.3.0-rc.2 with upstream superpowers 7.1.0: a packed `.tgz` installed into a profile publishes all 15 skills through the registry and delivers the reminder once per session.
-- The plugin imports no Harness package, so it mirrors two `@deepseek-ai/dsh-skill` constants by hand: the rank a packaged skill carries (`BUNDLED_SKILL_RANK`, 600) and the registry's skill-name rule. `engines.dsh` pins the release they were checked against; re-check both when targeting a newer DSH.
+- The plugin imports no Harness package, so it mirrors two `@deepseek-ai/dsh-skill` constants by hand: the rank a packaged skill carries (`BUNDLED_SKILL_RANK`, 600) and the registry's skill-name rule. `engines.dsh` accepts 0.3.0 and later (the constants were checked against 0.3.0-rc.2); re-check both when targeting a newer DSH.
 - A development install (`link:` in a profile's `package.json`) resolves this package by its real path, outside any `node_modules`, so `@deepseek-ai/schemastery` cannot be found there. Use the packed `.tgz`, or install into the profile with `plugin_manager`, when testing a linked checkout.
 
 ## Maintaining the vendored copy

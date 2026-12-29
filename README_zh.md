@@ -94,7 +94,7 @@ npm publish                      # 发布 package.json 里的版本
 
 包名带 scope，而 scoped 包默认按私有发布；`package.json` 里的 `publishConfig.access: public` 让 `npm publish` 直接以公开方式发出，不用再附加 `--access public`。
 
-每次发版都要 bump `version`，包括仅为同步新上游 tag 的发版（同步脚本会打印提醒）。插件市场从发布的 tarball 里读 `name`、`version`、`dsh.bundle`、`icon.svg` 和 `locale/*.json`，所以先 `npm pack` 并核对它打印的文件清单。`engines.dsh`（`^0.3.0-rc.2`）决定哪些 DSH 版本允许加载它。
+每次发版都要 bump `version`，包括仅为同步新上游 tag 的发版（同步脚本会打印提醒）。插件市场从发布的 tarball 里读 `name`、`version`、`dsh.bundle`、`icon.svg` 和 `locale/*.json`，所以先 `npm pack` 并核对它打印的文件清单。`engines.dsh`（`>=0.3.0`）决定哪些 DSH 版本允许加载它。
 
 ## 配置
 
@@ -115,7 +115,7 @@ bundle 的 row id 是 `haogooder-superpowers`——刻意带上 scope 前缀：�
 - 如果用户自己已有同名技能（例如 `~/.agents/skills/using-superpowers.md`），DSH 的注册表优先采用更近的用户层；本 bundle 只补上其它来源都没有提供的技能名，不会静默覆盖你已有的技能。
 - 技能内容是上游的，包括“先调用技能再行动”这类指令。上游按平台适配的地方也点名了其他 harness——`using-superpowers` 列了 Claude Code、Codex、Pi、Antigravity、Hermes、Muse 的参考文件，唯独没有 DSH；派发子 agent 的几个技能也假设存在一个按 DSH 没有的名字调用的 subagent 工具，在 DSH 上使用时需要映射到你当前会话自己的工具。请像对待你交给 agent 的任何指令一样审阅它们。
 - 已在 DeepSeek Harness 0.3.0-rc.2 + 上游 superpowers 7.1.0 上验证：把打包后的 `.tgz` 装进 profile，15 个技能都能通过注册表发布出来，开场提醒每会话只下发一次。
-- 插件不 import 任何 Harness 包，因此按手工镜像了 `@deepseek-ai/dsh-skill` 的两个常量——打包技能的 rank（`BUNDLED_SKILL_RANK`，600）和技能名规则。`engines.dsh` 锁定了验证过的版本；目标 DSH 更新时需要复核这两个常量。
+- 插件不 import 任何 Harness 包，因此按手工镜像了 `@deepseek-ai/dsh-skill` 的两个常量——打包技能的 rank（`BUNDLED_SKILL_RANK`，600）和技能名规则。`engines.dsh` 放行 0.3.0 及之后的版本（这两个常量是在 0.3.0-rc.2 上核对过的）；目标 DSH 更新时需要复核这两个常量。
 - 开发态安装（profile 的 `package.json` 里用 `link:`）会按包的**真实路径**解析，不在任何 `node_modules` 下，因此找不到 `@deepseek-ai/schemastery`。测试 linked checkout 时请改用打包的 `.tgz`，或用 `plugin_manager` 装进 profile。
 
 ## 维护随包副本
