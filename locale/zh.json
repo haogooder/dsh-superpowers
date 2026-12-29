@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Superpowers",
+    "title": "@haogooder/dsh-superpowers",
     "description": "把 obra/superpowers 的 15 个技能（头脑风暴、写计划、测试驱动开发、系统化调试、代码评审、git worktree、收尾分支等）放进每个会话的技能目录，模型用 `skill` 工具即可加载。每个会话的第一步还会附带一次 using-superpowers 提醒，让它先找技能再动手。技能在你自己的会话里运行、读写你自己的文件与凭据，自身不联网；把 `haogooder-superpowers` 行设成 `injectEntryReminder: false` 可关掉提醒，卸载这个 bundle 则连同技能一起移除。",
     "detail": "docs/DETAIL.zh.md"
   }
