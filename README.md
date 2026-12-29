@@ -12,7 +12,23 @@ The skills ship inside this package. Nothing is downloaded at load, no file is w
 - **The entry reminder, once per session.** Session one's first `agent/pre-step` gets upstream's own bootstrap text (the full `using-superpowers` body plus a one-line exemption for delegated sessions), delivered as a user-role message sourced `superpowers`. Later steps do not repeat it.
 - **Provenance you can check.** `UPSTREAM.json` records the upstream repository, version, and a per-skill `sha256` plus the file list — the tag and commit too when the sync came from git; `LICENSE.superpowers` carries upstream's MIT license.
 
-Skills included: `brainstorming`, `diagnosing-superpowers`, `dispatching-parallel-agents`, `executing-plans`, `finishing-a-development-branch`, `receiving-code-review`, `requesting-code-review`, `subagent-driven-development`, `systematic-debugging`, `test-driven-development`, `using-git-worktrees`, `using-superpowers`, `verification-before-completion`, `writing-plans`, `writing-skills`.
+Skills included (all 15 verbatim from upstream):
+
+- `using-superpowers` — session entry: find and use skills before acting; the entry reminder points here
+- `brainstorming` — explore intent, requirements, and design before any creative work
+- `writing-plans` — turn requirements into a multi-step implementation plan
+- `executing-plans` — execute a written plan yourself, step by step, with review checkpoints
+- `subagent-driven-development` — run a plan's independent tasks through subagents
+- `dispatching-parallel-agents` — parallelize 2+ tasks with no shared state or sequencing
+- `test-driven-development` — write the failing test before the implementation
+- `systematic-debugging` — find the root cause before fixing any bug, test failure, or surprise
+- `verification-before-completion` — run verification commands and confirm output before claiming success
+- `requesting-code-review` — request review when finishing a task or before merging
+- `receiving-code-review` — verify review feedback with technical rigor, not blind implementation
+- `using-git-worktrees` — isolate feature work with git worktrees
+- `finishing-a-development-branch` — merge, PR, or clean up once implementation is done
+- `writing-skills` — create, edit, and verify skills before deployment
+- `diagnosing-superpowers` — investigate a session that went wrong and build a bug report
 
 ## Install
 

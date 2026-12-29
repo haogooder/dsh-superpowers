@@ -12,7 +12,23 @@
 - **开场提醒，每个会话一次。** 会话第一步的 `agent/pre-step` 会收到上游自己的 bootstrap 文本（完整的 `using-superpowers` 正文，加上一行给子 agent 的豁免说明），以 `superpowers` 为来源的用户角色消息下发。后续步骤不会重复。
 - **可核对来源。** `UPSTREAM.json` 记录上游仓库、版本，以及每个技能的 `sha256` 和文件清单；从 git 同步时还会带上 tag 与 commit。`LICENSE.superpowers` 是上游的 MIT 许可证。
 
-包含技能：`brainstorming`、`diagnosing-superpowers`、`dispatching-parallel-agents`、`executing-plans`、`finishing-a-development-branch`、`receiving-code-review`、`requesting-code-review`、`subagent-driven-development`、`systematic-debugging`、`test-driven-development`、`using-git-worktrees`、`using-superpowers`、`verification-before-completion`、`writing-plans`、`writing-skills`。
+包含技能（15 个全部原样取自上游）：
+
+- `using-superpowers` — 会话入口：先查技能再动手；开场提醒指向的就是它
+- `brainstorming` — 头脑风暴：任何创造性工作开始前，先探索意图、需求与设计
+- `writing-plans` — 写计划：把需求整理成多步实施计划
+- `executing-plans` — 执行计划：亲自按书面计划分步实施，带检查点
+- `subagent-driven-development` — 子 agent 驱动开发：把计划中的独立任务派给子 agent 执行
+- `dispatching-parallel-agents` — 并行派发：2 个以上互不依赖的任务并行处理
+- `test-driven-development` — 测试驱动开发：先写失败的测试，再写实现
+- `systematic-debugging` — 系统化调试：遇到 bug、测试失败或异常行为时先定位根因
+- `verification-before-completion` — 完成前验证：先跑验证命令拿到证据，再宣称完成
+- `requesting-code-review` — 请求代码评审：任务完成或合并前发起评审
+- `receiving-code-review` — 接收评审意见：技术严谨地核实每条意见，不盲改
+- `using-git-worktrees` — git worktree：为特性开发准备隔离工作区
+- `finishing-a-development-branch` — 收尾分支：实现完成后选择合并、PR 或清理
+- `writing-skills` — 编写技能：创建、修改、发布前验证技能本身
+- `diagnosing-superpowers` — 诊断：会话结果不对劲时排查原因、构造 bug 报告
 
 ## 安装
 
