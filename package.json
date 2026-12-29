@@ -41,7 +41,7 @@
   "homepage": "https://github.com/obra/superpowers",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/obra/superpowers.git"
+    "url": "git+https://github.com/haogooder/dsh-superpowers.git"
   },
   "engines": {
     "node": ">=20",
