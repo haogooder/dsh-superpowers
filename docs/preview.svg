@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Superpowers skills joined to a conversation, with the first-step reminder carrying the using-superpowers entry skill">
+  <defs>
+    <linearGradient id="spv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#e3e9ff"/>
+    </linearGradient>
+    <linearGradient id="spv-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f8ff"/>
+    </linearGradient>
+    <linearGradient id="spv-bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4b8"/>
+      <stop offset="1" stop-color="#f2b134"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="300" rx="18" fill="url(#spv-bg)"/>
+
+  <!-- A conversation: the first step is where the reminder lands. -->
+  <rect x="40" y="38" width="292" height="168" rx="14" fill="url(#spv-panel)" stroke="#c7d1f7" stroke-width="2"/>
+  <rect x="62" y="58" width="190" height="12" rx="6" fill="#c9d3f5"/>
+  <rect x="62" y="80" width="248" height="12" rx="6" fill="#dee4fa"/>
+  <rect x="62" y="102" width="150" height="12" rx="6" fill="#dee4fa"/>
+
+  <rect x="62" y="132" width="248" height="52" rx="12" fill="#eef2ff" stroke="#aebcf0" stroke-width="2"/>
+  <path d="M84 144l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#3f5fd8"/>
+  <rect x="102" y="142" width="120" height="10" rx="5" fill="#98a9e6"/>
+  <rect x="102" y="162" width="186" height="9" rx="4.5" fill="#c3cdf0"/>
+
+  <!-- The bridge: the packaged skills reach the session's first step. -->
+  <path d="M332 142h76" stroke="#3f5fd8" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
+  <circle cx="332" cy="142" r="5" fill="#3f5fd8"/>
+  <circle cx="408" cy="142" r="5" fill="#3f5fd8"/>
+
+  <!-- The skill catalog the bundle publishes. -->
+  <rect x="412" y="38" width="188" height="168" rx="14" fill="url(#spv-panel)" stroke="#c7d1f7" stroke-width="2"/>
+  <rect x="432" y="58" width="96" height="10" rx="5" fill="#98a9e6"/>
+  <g fill="#d7def8" stroke="#b3c0ee" stroke-width="1.5">
+    <rect x="432" y="82" width="46" height="34" rx="8"/>
+    <rect x="486" y="82" width="46" height="34" rx="8"/>
+    <rect x="540" y="82" width="46" height="34" rx="8"/>
+    <rect x="432" y="126" width="46" height="34" rx="8"/>
+    <rect x="486" y="126" width="46" height="34" rx="8"/>
+    <rect x="540" y="126" width="46" height="34" rx="8"/>
+    <rect x="432" y="170" width="46" height="20" rx="8"/>
+    <rect x="486" y="170" width="46" height="20" rx="8"/>
+    <rect x="540" y="170" width="46" height="20" rx="8"/>
+  </g>
+  <path d="M455 84l-7 12h5l-3 10 9-13h-5l4-9z" fill="url(#spv-bolt)" stroke="#b7811a" stroke-width="1"/>
+  <path d="M509 84l-7 12h5l-3 10 9-13h-5l4-9z" fill="url(#spv-bolt)" stroke="#b7811a" stroke-width="1"/>
+  <path d="M563 128l-7 12h5l-3 10 9-13h-5l4-9z" fill="url(#spv-bolt)" stroke="#b7811a" stroke-width="1"/>
+</svg>

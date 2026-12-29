@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Superpowers">
+  <defs>
+    <linearGradient id="sp-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f7cf7"/>
+      <stop offset="1" stop-color="#1f3fb8"/>
+    </linearGradient>
+    <linearGradient id="sp-bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4b8"/>
+      <stop offset="1" stop-color="#f6b73c"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#sp-sky)"/>
+  <path d="M35.5 12 20 36.5h10.5L26.5 52 44 26.5H33z" fill="url(#sp-bolt)"/>
+  <path d="M35.5 12 20 36.5h10.5L26.5 52 44 26.5H33z" fill="none" stroke="#12245f" stroke-opacity="0.35" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="46.5" cy="16.5" r="3" fill="#ffffff" fill-opacity="0.75"/>
+  <circle cx="17.5" cy="47.5" r="2" fill="#ffffff" fill-opacity="0.55"/>
+</svg>

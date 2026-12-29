@@ -1,0 +1,74 @@
+{
+  "name": "@haogooder/dsh-superpowers",
+  "version": "7.1.0",
+  "description": "Superpowers for DeepSeek Harness: the 15 skills of obra/superpowers, plus a once-per-session reminder that puts them to work.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "skills",
+    "UPSTREAM.json",
+    "LICENSE.superpowers",
+    "README.md",
+    "README_zh.md",
+    "tools/sync-upstream.mjs",
+    "tools/self-test.mjs",
+    "tools/run-self-test.mjs",
+    "tools/schemastery-shim.mjs"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "superpowers",
+    "skills",
+    "tdd",
+    "debugging",
+    "brainstorming"
+  ],
+  "license": "MIT",
+  "author": "obra (upstream skills); packaged for DeepSeek Harness",
+  "homepage": "https://github.com/obra/superpowers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/obra/superpowers.git"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.0"
+  },
+  "scripts": {
+    "test": "node tools/run-self-test.mjs",
+    "test:files": "node tools/self-test.mjs",
+    "sync-upstream": "node tools/sync-upstream.mjs",
+    "check-upstream": "node tools/sync-upstream.mjs --check"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "upstream": {
+      "repository": "obra/superpowers",
+      "version": "7.1.0",
+      "license": "MIT",
+      "syncedAt": "2026-12-25T06:45:34.716Z"
+    }
+  }
+}

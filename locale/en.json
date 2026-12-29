@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Superpowers",
+    "description": "Adds the 15 Superpowers skills (brainstorming, planning, TDD, systematic debugging, code review, worktrees, finishing branches) to every session's skill catalog, so the agent can load them with the `skill` tool. Each session's first step also carries the using-superpowers reminder once, which tells the agent to reach for a skill before acting. Skills run inside your session against your own files and credentials, with no network access of their own; turn the reminder off with the `haogooder-superpowers` row's `injectEntryReminder: false`, and removing the bundle removes the skills.",
+    "detail": "docs/DETAIL.md"
+  }
+}

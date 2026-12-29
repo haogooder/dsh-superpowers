@@ -1,0 +1,38 @@
+# Installed dependencies.
+# The package ships everything it needs, and a raw checkout has no node_modules:
+# tools/run-self-test.mjs borrows @deepseek-ai/schemastery from an installed
+# profile instead. Never commit an install tree.
+node_modules/
+
+# Release artifacts.
+# `npm pack` drops haogooder-dsh-superpowers-<version>.tgz here during a
+# release; the tarball is what gets published, not what gets committed.
+*.tgz
+
+# Publish credentials.
+# .npmrc can carry the //registry.npmjs.org/:_authToken that `npm publish` uses.
+.npmrc
+.env
+.env.*
+
+# Package-manager lockfiles.
+# This is a published library, not an app: consumers resolve their own graph,
+# and the repo keeps none. Delete this block if you decide to pin one.
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Logs.
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Editors and OS noise.
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

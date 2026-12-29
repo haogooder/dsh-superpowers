@@ -1,0 +1,18 @@
+# The bundle layer this package inserts into a profile.
+#
+# Installed with `dsh plugin --profile <profile> add` (or the agent's
+# `plugin_manager` `install_bundle`), then selected by name in the profile's
+# `dsh.profile.bundles`. The loader resolves `@haogooder/dsh-superpowers`
+# from the profile's node_modules.
+#
+# The row has no config on purpose: the defaults register the 15 skills and
+# deliver the once-per-session `using-superpowers` reminder. To turn the
+# reminder off without disabling the skills, override the row in the profile's
+# own cordis.patch.yml:
+#
+#   - id: haogooder-superpowers
+#     config:
+#       injectEntryReminder: false
+- insert:
+    - id: haogooder-superpowers
+      name: '@haogooder/dsh-superpowers'
