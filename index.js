@@ -137,7 +137,16 @@ function reminderMessage(text) {
 /** Config accepted for the plugin in `cordis.patch.yml`. */
 export const Config = z.object({
   /** Whether a session's first step carries the `using-superpowers` reminder. Defaults to true. */
-  injectEntryReminder: z.boolean().default(true),
+  injectEntryReminder: z.boolean().default(true)
+    // The Plugin Manager's settings form renders `meta.description`; `""` is
+    // the locale fallback, `zh`/`zh-CN`/`en` cover the locales DSH ships.
+    .description('Remind each session once, on its first step, to reach for a skill before acting.')
+    .i18n({
+      '': 'Remind each session once, on its first step, to reach for a skill before acting.',
+      en: 'Remind each session once, on its first step, to reach for a skill before acting.',
+      zh: '每个会话的第一步附带一次提醒，让 agent 先找技能再动手。',
+      'zh-CN': '每个会话的第一步附带一次提醒，让 agent 先找技能再动手。',
+    }),
 })
 
 /**
