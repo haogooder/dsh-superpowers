@@ -1,6 +1,6 @@
 {
   "name": "@haogooder/dsh-superpowers",
-  "version": "7.1.0",
+  "version": "7.1.1",
   "description": "Superpowers for DeepSeek Harness: the 15 skills of obra/superpowers, plus a once-per-session reminder that puts them to work.",
   "type": "module",
   "main": "index.js",
