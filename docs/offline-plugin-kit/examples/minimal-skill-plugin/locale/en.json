@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Hello (template)",
+    "description": "Minimal DeepSeek Harness plugin template: publishes one `hello-dsh` skill so you can see the whole chain work — package, patch row, skill provider, Plugin Manager entry. Rename everything to start your own plugin; removing the `dsh-hello` bundle removes the skill."
+  }
+}

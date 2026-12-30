@@ -1,0 +1,11 @@
+# The bundle layer this template inserts into a profile.
+#
+# Automatic: installing the package (`dsh plugin add <tarball>`) mounts this
+# row, because package.json declares dsh.bundle.patch. Do NOT copy this row
+# into the profile's own cordis.patch.yml — that double-mounts the id and
+# crashes the loader. To override config later, write a same-id row with only
+# a `config:` key (this template has no config; see kit doc 05 for the
+# Config schema that would add one).
+- insert:
+    - id: dsh-hello
+      name: 'dsh-hello'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Hello（模板）",
+    "description": "最小的 DeepSeek Harness 插件模板：发布一个 `hello-dsh` 技能，把整条链路走通给你看——npm 包、补丁行、技能 provider、Plugin Manager 展示。全局改名后即可作为你自己插件的起点；卸载 `dsh-hello` 这个 bundle 即移除技能。"
+  }
+}
